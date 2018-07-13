@@ -5,7 +5,7 @@ Our content pages are created using a type of language called **Markdown**. Mark
 
 All of the content for this project is located in a folder called `content`. The content folder is [located here](https://github.com/govau/ausgov/tree/develop/src/pages/content).
 
-# Content Administration
+# Content Administration 📖
 
 ## Prerequisites
 To administrator content on this site we first need to go through a couple introductory tasks. 
@@ -16,11 +16,11 @@ To administrator content on this site we first need to go through a couple intro
 ## Add a page
 To add a content page find the `Create new file` button located in the top right corner of the content folder.
 
-< CREATE NEW FILE IMAGE >
+![content-options](https://github.com/govau/ausgov/blob/develop/doc/content-administration-highlight-content-options.png)
 
 Give the page a relevant title to what your content is about.
 
-< CREATE NEW FILE TITLE & BODY >
+![add-a-content-file](https://github.com/govau/ausgov/blob/develop/doc/content-add-file.png)
 
 > NOTE: The page title needs to place `-` characters where a space ` ` would be. For example, a page title like `about australia` needs to be written as `about-australia`. We'd also prefer the titles to be all lowercase.
 
@@ -29,17 +29,17 @@ Give the page a relevant title to what your content is about.
 ## Edit a page
 To edit a page find the file that you want to edit and click on the pencil icon in the top right hand corner. 
 
-< EDIT FILE PENCIL ICON > 
+![edit-file-editor](https://github.com/govau/ausgov/blob/develop/doc/content-administration-editor.png)
 
-Once you click the pencil a typical WSYWIG editor will open and you'll be able to write and update content until your heart contents!
+Once you click the pencil a typical WYSIWYG editor will open and you'll be able to write and update content until your heart contents!
 
-< EDIT FILE EDITOR > 
+![save-changes](https://github.com/govau/ausgov/blob/develop/doc/content-commit-changes.png)
 
-< EDIT COMMIT CHANGES > 
-After making your changes to the f
-ile you'll need to *Save* or Commit the changes at the bottom of the page. Give your change a title such as `Fixed typo` and a description such as `There was a typo with the word there, it should be their`. 
+After making your changes to the file you'll need to *Save* or Commit the changes at the bottom of the page. Give your change a title such as `Fixed typo` and a description such as `There was a typo with the word there, it should be their`. 
 
 Make sure you've selected: `Commit directly to the develop branch.` and then hit the big green button `Commit changes`.
+
+After the changes have been committed, the website will do some magic then refresh with your new changes. 
 
 ## Remove a page
 Currently, removing a page could result in a breaking change such as breaking a link. For now, if you're looking to delete a content page that links somewhere, talk with one of the administrators.

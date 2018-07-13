@@ -14,7 +14,7 @@ To administrator content on this site we first need to go through a couple intro
 - Ensure your GitHub account is a `collaborator` on this project, you might need to speak with an [administrator](https://github.com/govau/ausgov/blob/develop/CONTRIBUTORS.md) to do this.
 
 ## Add a page
-To add a content page simply find the `Create new file` button located in the top right corner of the content folder.
+To add a content page find the `Create new file` button located in the top right corner of the content folder.
 
 < CREATE NEW FILE IMAGE >
 
@@ -27,5 +27,19 @@ Give the page a relevant title to what your content is about.
 > WARNING: If you can't see a `Create new file` button it might be because you haven't got the correct account permissions, so you'll need to have a chat with one of the administrators.   
 
 ## Edit a page
+To edit a page find the file that you want to edit and click on the pencil icon in the top right hand corner. 
+
+< EDIT FILE PENCIL ICON > 
+
+Once you click the pencil a typical WSYWIG editor will open and you'll be able to write and update content until your heart contents!
+
+< EDIT FILE EDITOR > 
+
+< EDIT COMMIT CHANGES > 
+After making your changes to the f
+ile you'll need to *Save* or Commit the changes at the bottom of the page. Give your change a title such as `Fixed typo` and a description such as `There was a typo with the word there, it should be their`. 
+
+Make sure you've selected: `Commit directly to the develop branch.` and then hit the big green button `Commit changes`.
 
 ## Remove a page
+Currently, removing a page could result in a breaking change such as breaking a link. For now, if you're looking to delete a content page that links somewhere, talk with one of the administrators.

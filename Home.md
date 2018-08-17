@@ -16,7 +16,7 @@ To administrate content on this site we first need to go through a couple introd
 ## Adding a page
 >Warning: Please make sure you are in the **develop branch** first.
 
-![branch-selection](https://github.com/govau/ausgov/blob/3c3ba0e3fabcb0ee462a9f5f22b92e3bd8875388/doc/content-branch-selection.png)
+![branch-selection](https://github.com/govau/ausgov/blob/develop/doc/content-branch-selection.png)
 
 
 To add a content page, click one the `Create new file` button located in the top right corner of the content folder.
